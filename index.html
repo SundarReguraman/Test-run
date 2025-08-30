@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Sundar Reguraman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem;">
+        <div class="logo" style="font-size: 2rem; font-weight: bold;">
+            Sundar Reguraman
+        </div>
+        <nav>
+            <ul style="display: flex; gap: 2rem; list-style: none; margin: 0; padding: 0;">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Sundar Reguraman, passionate about web development and technology. I love building creative and efficient solutions for the web.</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Python</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+                <div style="border: 1px solid #cccccc; padding: 1rem; width: 300px;">
+                    <h3>Project One</h3>
+                    <p>A web app for managing tasks efficiently.</p>
+                    <a href="#">View Project</a>
+                </div>
+                <div style="border: 1px solid #ccc; padding: 1rem; width: 300px;">
+                    <h3>Project Two</h3>
+                    <p>Portfolio website built with React.</p>
+                    <a href="#">View Project</a>
+                </div>
+                <div style="border: 1px solid #ccc; padding: 1rem; width: 300px;">
+                    <h3>Project Three</h3>
+                    <p>Weather dashboard using API integration.</p>
+                    <a href="#">View Project</a>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer style="text-align: center; padding: 1rem 0;">
+        <p>&copy; 2025 Sundar Reguraman</p>
+    </footer>
+</body>
+</html>
